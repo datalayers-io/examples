@@ -19,7 +19,7 @@ mvn package
 ```bash
 # 拷贝依赖到 target/libs（jar 的 manifest 依赖 classpathPrefix=libs/）
 mvn dependency:copy-dependencies -DoutputDirectory=target/libs
-java -jar target/ArrowFilghtSqlTest-1.0-SNAPSHOT.jar
+java -jar target/ArrowFlightSqlTest-1.0-SNAPSHOT.jar
 ```
 
 > 示例默认连接 `127.0.0.1:8360`（Arrow Flight SQL 端口），账号 `admin`/`public`，库 `test`。
